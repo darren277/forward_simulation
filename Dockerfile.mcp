@@ -1,0 +1,6 @@
+FROM python:3.12-slim
+WORKDIR /app
+RUN pip install --no-cache-dir simpy==4.1.1 "mcp>=1.12,<2" "pydantic>=2.11,<3"
+COPY simulation.py mcp_server.py ./
+USER 10001
+CMD ["python","mcp_server.py"]
