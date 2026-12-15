@@ -1,0 +1,11 @@
+{
+  "model": "intervention.v1",
+  "seed": 42,
+  "trials": 2000,
+  "horizon": 24,
+  "actions": [
+    {"name":"Rapid response","cause":"delay","cost":60,"loss":500,
+     "mean_time_to_loss":12,"delay":1,"duration":[1,3],"effectiveness":0.9,
+     "disruption_per_time":4}
+  ]
+}
